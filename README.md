@@ -64,7 +64,9 @@ I am a beginner developer. I want to learn a lot of things in this journey. Curr
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sio87&amp;bg_color=090B0D&amp;color=C7CDD1&amp;line=9B3545&amp;point=9BDBA4&amp;area_color=28323A&amp;area=true&amp;hide_border=true&amp;custom_title=SIGNAL%20ACTIVITY" width="100%" alt="GitHub activity graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sio87&amp;bg_color=090B0D&amp;color=C7CDD1&amp;line=9B3545&amp;point=9BDBA4&amp;area_color=28323A&amp;area=true&amp;hide_border=true&amp;custom_title=SIGNAL%20ACTIVITY"
+       width="100%"
+       alt="sio87 GitHub activity graph">
 </p>
 
 <p align="center">
