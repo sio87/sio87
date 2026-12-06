@@ -39,13 +39,13 @@ I am a beginner developer. I want to learn a lot of things in this journey. Curr
 
 <p align="center">
   <a href="https://github.com/sio87/sio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sio87&repo=sio&bg_color=090B0D&title_color=9BDBA4&text_color=C7CDD1&icon_color=9B3545&hide_border=true" alt="Sio repository">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=sio87&amp;repo=sio&amp;bg_color=090B0D&amp;title_color=9BDBA4&amp;text_color=C7CDD1&amp;icon_color=9B3545&amp;hide_border=true" alt="Sio portfolio">
   </a>
   <a href="https://github.com/sio87/pyprojectsmin">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sio87&repo=pyprojectsmin&bg_color=090B0D&title_color=9BDBA4&text_color=C7CDD1&icon_color=9B3545&hide_border=true" alt="Pyprojectsmin repository">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=sio87&amp;repo=pyprojectsmin&amp;bg_color=090B0D&amp;title_color=9BDBA4&amp;text_color=C7CDD1&amp;icon_color=9B3545&amp;hide_border=true" alt="Python projects">
   </a>
   <a href="https://github.com/sio87/tulips">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sio87&repo=tulips&bg_color=090B0D&title_color=9BDBA4&text_color=C7CDD1&icon_color=9B3545&hide_border=true" alt="Tulips repository">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=sio87&amp;repo=tulips&amp;bg_color=090B0D&amp;title_color=9BDBA4&amp;text_color=C7CDD1&amp;icon_color=9B3545&amp;hide_border=true" alt="Tulips">
   </a>
 </p>
 
@@ -64,7 +64,7 @@ I am a beginner developer. I want to learn a lot of things in this journey. Curr
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sio87&bg_color=090B0D&color=C7CDD1&line=9B3545&point=9BDBA4&area_color=28323A&area=true&hide_border=true&custom_title=SIGNAL%20ACTIVITY" width="100%" alt="GitHub activity graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sio87&amp;bg_color=090B0D&amp;color=C7CDD1&amp;line=9B3545&amp;point=9BDBA4&amp;area_color=28323A&amp;area=true&amp;hide_border=true&amp;custom_title=SIGNAL%20ACTIVITY" width="100%" alt="GitHub activity graph">
 </p>
 
 <p align="center">
@@ -78,13 +78,16 @@ I am a beginner developer. I want to learn a lot of things in this journey. Curr
 ## ⌁ WIRED // SYSTEM STATISTICS
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sio87&hide_border=true&background=090B0D&ring=9B3545&fire=9BDBA4&currStreakNum=C7CDD1&sideNums=C7CDD1&currStreakLabel=9BDBA4&sideLabels=9AA3AF&dates=6B7280" alt="sio87 GitHub streak">
+  <sub>DEVELOPER PERFORMANCE · NODE ANALYSIS</sub>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sio87&show_icons=true&hide_border=true&bg_color=090B0D&title_color=9BDBA4&icon_color=9B3545&text_color=C7CDD1" alt="sio87 GitHub stats">
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sio87&layout=compact&hide_border=true&bg_color=090B0D&title_color=9BDBA4&text_color=C7CDD1" alt="Top languages">
+  <a href="https://github.com/sio87">
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=sio87&amp;show_icons=true&amp;hide_border=true&amp;bg_color=090B0D&amp;title_color=9BDBA4&amp;icon_color=9B3545&amp;text_color=C7CDD1" alt="GitHub statistics">
+  </a>
+  <a href="https://github.com/sio87">
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sio87&amp;layout=compact&amp;hide_border=true&amp;bg_color=090B0D&amp;title_color=9BDBA4&amp;text_color=C7CDD1" alt="Top languages">
+  </a>
 </p>
 
 <p align="center">
