@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/lain-header.svg" alt="Retro terminal banner: connecting to node sio87" width="100%">
+  <img src="lain-header.svg" alt="Retro terminal banner: connecting to node sio87" width="100%">
 </p>
 
 # Daniel Mulay
@@ -17,7 +17,7 @@ I am a beginner developer. I want to learn a lot of things in this journey. Curr
 - 📍 Based in **Philippines**
 - ⚡ Fun fact: I have unsettling body clock
 
-<p align="center"><img src="./lain-divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="ain-divider.svg" alt="" width="100%"></p>
 
 ## 🛠️ Tech Stack
 
@@ -25,7 +25,7 @@ I am a beginner developer. I want to learn a lot of things in this journey. Curr
 
 **Tools & editors:** ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Fedora](https://img.shields.io/badge/-Fedora-555555?style=flat-square&logo=fedora&logoColor=white) ![laragon](https://img.shields.io/badge/-laragon-555555?style=flat-square&logo=laragon&logoColor=white) ![docker](https://img.shields.io/badge/-docker-555555?style=flat-square&logo=docker&logoColor=white)
 
-<p align="center"><img src="./lain-divider.svg" alt="" width="100%"></p>
+<p align="center"><img src="lain-divider.svg" alt="" width="100%"></p>
 
 ## 📊 GitHub Stats
 
