@@ -1,7 +1,9 @@
 <p align="center">
   <img src="./lain-header.svg" alt="Retro terminal banner: connecting to node sio87" width="100%">
 </p>
-
+<p align="center">
+  <img src="./lain-divider.svg" alt="" width="100%">
+</p>
 # Daniel Mulay
 
 > I see vision.
@@ -17,9 +19,7 @@ I am a beginner developer. I want to learn a lot of things in this journey. Curr
 - Based in **Philippines**
 - Fun fact: I have an unsettling body clock.
 
-<p align="center">
-  <img src="./lain-divider.svg" alt="" width="100%">
-</p>
+
 
 ## Tech Stack
 
