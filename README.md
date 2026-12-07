@@ -4,7 +4,7 @@
 <p align="center">
   <img src="./lain-divider.svg" alt="" width="100%">
 </p>
-## About Me
+# About Me
 
 I am a beginner developer. I want to learn a lot of things in this journey. Currently exploring IT fields like web development, cybersecurity, and more.
 
